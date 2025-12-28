@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evan Andeta - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1 id="typing-name"></h1>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button id="dark-mode-toggle" class="dark-mode-btn" aria-label="Toggle dark mode" aria-pressed="false">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>I am Evan Andeta, a Frontend Developer with a passion for creating engaging web experiences. I graduated with a degree in Informatics Engineering from Dian Nuswantoro University.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-controls">
+                <button id="edit-skills-btn" class="small-btn" aria-expanded="false">Edit skills</button>
+                <div id="skill-admin" hidden aria-hidden="true"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <div class="skill" data-percent="90">
+                        <span class="skill-name">Communication</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill" data-percent="85">
+                        <span class="skill-name">Teamwork</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill" data-percent="80">
+                        <span class="skill-name">Time Management</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill" data-percent="75">
+                        <span class="skill-name">Problem Solving</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Hard Skills</h3>
+                    <div class="skill" data-percent="90">
+                        <span class="skill-name">Web Development</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill" data-percent="85">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill" data-percent="70">
+                        <span class="skill-name">Database Management</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill" data-percent="65">
+                        <span class="skill-name">Design Tools</span>
+                        <div class="skill-bar" aria-hidden="true"><div class="skill-fill"></div></div>
+                        <span class="skill-percent">65%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <h3>Fish Chatbot Website</h3>
+                    <p>A chatbot website focused on information about fish. Built with HTML, CSS, and JSON for the dataset. The chatbot functionality is implemented using Python.</p>
+                    <p><strong>Technologies:</strong> HTML, CSS, JSON, Python</p>
+                </div>
+                <div class="project">
+                    <h3>Tour Agent Website</h3>
+                    <p>A tour agent platform with form submission and payment integration. Developed using JavaScript and React.js framework, including a third-party payment gateway (Midtrans).</p>
+                    <p><strong>Technologies:</strong> JavaScript, React.js, Midtrans</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out for collaborations or opportunities!</p>
+
+            <form id="contact-form" novalidate>
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" required>
+
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="_replyto" required>
+
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="6" required></textarea>
+
+                <label class="consent">
+                    <input type="checkbox" id="contact-consent" required>
+                    I agree to be contacted regarding this message.
+                </label>
+
+                <button type="submit" id="contact-submit">Send Message</button>
+
+                <div id="contact-status" role="status" aria-live="polite"></div>
+            </form>
+
+            <p class="alt-contact">Or email: <a href="mailto:evanwork.access@gmail.com">evanwork.access@gmail.com</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Evan Andeta. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
